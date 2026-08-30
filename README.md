@@ -19,28 +19,13 @@ Type the title or author you're looking for, then sweep your camera across a phy
 
 ## Screenshots
 
-> **TODO:** Replace the placeholders below with real screenshots. On your phone: take a screenshot on each screen (Android: power + volume-down; iOS: side + volume-up), airdrop/transfer them to this repo under `docs/screenshots/`, then update the filenames below to match.
-
-| Your Shelf | Scan a Book | Find on Shelf |
-|---|---|---|
-| ![Shelf screen](docs/screenshots/first_interface.jpeg) | ![Scanner screen](docs/screenshots/find a book.jpeg) | ![Find on Shelf screen](docs/screenshots/scanning the shelf.jpeg) |
-(docs/screenshots/found it.jpeg)
-(docs/screenshots/not in the book_world.jpeg)
+docs/screenshots/first_interface.jpeg
+docs/screenshots/find a book.jpeg
+docs/screenshots/scanning the shelf.jpeg
+docs/screenshots/found it.jpeg
+docs/screenshots/not in the book_world.jpeg
 
 ---
-
-## Demo
-
-> **TODO:** Record a short screen capture of the app in action (Android: `adb shell screenrecord /sdcard/demo.mp4` or the built-in screen-record tile in Quick Settings; iOS: Control Center's screen recorder). Keep it under ~30 seconds — scan one book, show it land on the shelf, then a quick Find on Shelf sweep. Save it as `docs/demo.mp4` in this repo, or convert to a GIF (`docs/demo.gif`) if you'd rather it autoplay inline.
-
-<!--
-  Once you've added the file, uncomment one of these:
-
-  Video (GitHub renders <video> tags natively in README.md):
-  <video src="docs/demo.mp4" controls width="400"></video>
-
-  GIF (simpler, autoplays, no click needed):
-  ![Demo](docs/demo.gif)
 -->
 
 ---
